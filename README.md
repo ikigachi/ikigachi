@@ -23,33 +23,25 @@
 
 <h2>Tecnologías conocidas 👨🏻‍💻</h2>
 
-<table>
+<table align="center">
   <tr>
-    <td width="50%" valign="top">
-      <h3>Frontend</h3>
-      <img src="https://skillicons.dev/icons?i=html,css"/>
-      <br><br>
-      HTML · CSS
-    </td>
-    <td width="50%" valign="top">
-      <h3>Backend</h3>
-      <img src="https://skillicons.dev/icons?i=java,py,cpp"/>
-      <br><br>
-      Java · Python · C++
-    </td>
+    <th>Frontend</th>
+    <th>Backend</th>
+    <th>Databases</th>
+    <th>Containers</th>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>Databases</h3>
-      <img src="https://skillicons.dev/icons?i=mysql"/>
-      <br><br>
-      MySQL
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=html,css"/>
     </td>
-    <td width="50%" valign="top">
-      <h3>Containers</h3>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=java,py,cpp"/>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=mysql"/>
+    </td>
+    <td align="center">
       <img src="https://skillicons.dev/icons?i=docker"/>
-      <br><br>
-      Docker
     </td>
   </tr>
 </table>
