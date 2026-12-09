@@ -26,30 +26,30 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Lenguajes de programación</h3>
-      <img src="https://skillicons.dev/icons?i=java,py,cpp"/>
-      <br><br>
-      Java · Python · C++
-    </td>
-    <td width="50%" valign="top">
-      <h3>Bases de datos</h3>
-      <img src="https://skillicons.dev/icons?i=mysql"/>
-      <br><br>
-      MySQL
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Contenedores</h3>
-      <img src="https://skillicons.dev/icons?i=docker"/>
-      <br><br>
-      Docker
-    </td>
-    <td width="50%" valign="top">
       <h3>Frontend</h3>
       <img src="https://skillicons.dev/icons?i=html,css"/>
       <br><br>
       HTML · CSS
+    </td>
+    <td width="50%" valign="top">
+      <h3>Backend</h3>
+      <img src="https://skillicons.dev/icons?i=java,py,cpp"/>
+      <br><br>
+      Java · Python · C++
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Databases</h3>
+      <img src="https://skillicons.dev/icons?i=mysql"/>
+      <br><br>
+      MySQL
+    </td>
+    <td width="50%" valign="top">
+      <h3>Containers</h3>
+      <img src="https://skillicons.dev/icons?i=docker"/>
+      <br><br>
+      Docker
     </td>
   </tr>
 </table>
